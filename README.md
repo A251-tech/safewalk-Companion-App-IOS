@@ -15,6 +15,15 @@ Built with **SwiftUI** and **Firebase**, using an **MVC architecture with a sepa
 - **Timed check-ins**: the app asks "are you OK?" every 5 minutes; a missed check-in is flagged to the circle
 - **Emergency SOS**: sends the walker's live location to the circle, offers a one-tap emergency call, and supports cancelling a false alarm
 
+## Screenshots
+
+| Home | Active walk | Emergency SOS |
+|---|---|---|
+| <img src="01-home.jpg" width="220" alt="Home screen with destination search"> | <img src="02-active-walk.jpg" width="220" alt="Active walk with live sharing and check-in timer"> | <img src="03-sos.jpg" width="220" alt="Emergency SOS screen"> |
+
+| Rate your walk | Walk ended | Community map |
+|---|---|---|
+| <img src="04-rate-walk.jpg" width="220" alt="Post-walk rating for lighting, crowd and safety"> | <img src="05-walk-ended.jpg" width="220" alt="Walk ended screen"> | <img src="06-community-map.jpg" width="220" alt="Community map with rated grid squares"> |
 
 ## How the route score works
 
@@ -96,9 +105,11 @@ In Xcode, **Edit Scheme → Run → Options**, tick *Allow Location Simulation* 
 
 ## Known limitations
 
-
+- SMS to contacts is composed by the app but the user must press Send (iOS does not allow silent sending).
+- No push notifications (needs a paid Apple Developer account).
 - SOS does not contact emergency services automatically; it offers a one-tap call.
 - Anyone with a walk's private link can view that walk.
 - Ratings are anonymous, so one person can rate the same square more than once.
 - A route's score gives each rated square equal weight regardless of how many ratings it has.
 - Contacts see the walker's latest position as a marker, not the full trail.
+
